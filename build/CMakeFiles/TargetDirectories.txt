@@ -1,0 +1,5 @@
+/home/gunin/KublinOS/build/CMakeFiles/edit_cache.dir
+/home/gunin/KublinOS/build/CMakeFiles/rebuild_cache.dir
+/home/gunin/KublinOS/build/init/CMakeFiles/kinit.dir
+/home/gunin/KublinOS/build/init/CMakeFiles/edit_cache.dir
+/home/gunin/KublinOS/build/init/CMakeFiles/rebuild_cache.dir
