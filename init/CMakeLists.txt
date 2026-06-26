@@ -7,6 +7,7 @@ set(CMAKE_C_COMPILER musl-gcc)
 add_executable(kinit 
     main.c
     log.c
+    console.c
 )
 
 target_compile_options(kinit PRIVATE

@@ -1,4 +1,5 @@
 #include "log.h"
+#include "console.h"
 
 #include<stdio.h>
 
@@ -6,9 +7,7 @@ int main(void) {
     
     klog_init();
 
-    klog_info("Starting system initialization");
-
-    klog_ok("PD 1 Started");
+    console_init();
 
     while(1) {
 
