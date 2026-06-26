@@ -8,6 +8,7 @@ add_executable(kinit
     main.c
     log.c
     console.c
+    mount.c
 )
 
 target_compile_options(kinit PRIVATE
